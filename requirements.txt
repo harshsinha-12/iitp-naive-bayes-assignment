@@ -1,0 +1,10 @@
+# No external ML libraries required
+# This implementation uses only Python standard library
+
+# Python 3.x (tested with Python 3.8+)
+# Standard library modules used:
+# - re (regular expressions)
+# - collections (defaultdict)
+# - math (logarithm calculations)
+# - random (shuffling, sampling)
+# - urllib (for dataset download attempt)
